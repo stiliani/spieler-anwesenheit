@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spieler-Anwesenheit prüfen</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+</head>
+<body>
+<div class="container">
+    <h1>Spieler-Anwesenheit prüfen</h1>
+
+    <label>Screenshot 1: Angemeldete Spieler</label>
+    <input type="file" id="registeredImage" accept="image/*" />
+
+    <label>Screenshot 2: Anwesende Spieler</label>
+    <input type="file" id="presentImage" accept="image/*" />
+
+    <button id="analyzeBtn">Analysieren</button>
+
+    <div id="status"></div>
+
+    <div class="results">
+        <div>
+            <h2>Angemeldet</h2>
+            <ul id="registeredList"></ul>
+        </div>
+        <div>
+            <h2>Anwesend</h2>
+            <ul id="presentList"></ul>
+        </div>
+        <div>
+            <h2>Nicht erschienen</h2>
+            <ul id="missingList"></ul>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
